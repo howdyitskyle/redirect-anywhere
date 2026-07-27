@@ -2,7 +2,7 @@
 
 A Chrome extension that automatically redirects any website to an alternative of your choice. Configure rules with a simple UI, toggle them individually or all at once.
 
-<video src="assets/demo.webm" controls width="100%"></video>
+[demo.webm](https://github.com/user-attachments/assets/5388898f-dccb-4c4f-a9f2-1431ca76e0c1)
 
 ## Install (Developer Mode)
 
