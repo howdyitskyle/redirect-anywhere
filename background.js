@@ -47,10 +47,9 @@ async function syncDnrRules() {
   const { enabled, rules } = await getStorage();
   const activeRules = rules.filter(r => r.enabled);
   const dnrRules = activeRules.map(r => makeDnrRule(r.id, r.source, r.target));
-  const allIds = rules.map(r => r.id);
 
   await chrome.declarativeNetRequest.updateDynamicRules({
-    removeRuleIds: allIds,
+    removeRuleIds: Array.from({ length: 5000 }, (_, i) => i + 1),
     addRules: enabled ? dnrRules : []
   });
 
